@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+DS_Bootcamp_Part1/DSB4_Package_management.ID_1577671-1/src/ex03/lamonifi/
+DS_Bootcamp_Part1/DSB5_Efficient_code_practices.ID_1577672-1/src/ex05/ratings.csv
+ML1_Introduction/ML1_Introduction_ID_1254798-1/data/test.json
+ML1_Introduction/ML1_Introduction_ID_1254798-1/data/train.json

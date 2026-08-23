@@ -1,0 +1,15 @@
+Thu May 14 20:02:43 2026    profile.prof
+
+         1124743 function calls (1090740 primitive calls) in 2.990 seconds
+
+   Ordered by: cumulative time
+   List reduced from 2740 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    330/1    0.013    0.000    2.991    2.991 {built-in method builtins.exec}
+        1    0.000    0.000    2.991    2.991 financial_enhanced.py:1(<module>)
+        1    0.000    0.000    2.428    2.428 financial_enhanced.py:8(main)
+        1    0.000    0.000    1.922    1.922 /Users/dennybetelgeuse/Projects/school21/DSB4_Package_management.ID_1577671-1/src/ex04/lamonifi/lib/python3.13/site-packages/httpx/_api.py:174(get)
+        1    0.000    0.000    1.922    1.922 /Users/dennybetelgeuse/Projects/school21/DSB4_Package_management.ID_1577671-1/src/ex04/lamonifi/lib/python3.13/site-packages/httpx/_api.py:39(request)
+
+
